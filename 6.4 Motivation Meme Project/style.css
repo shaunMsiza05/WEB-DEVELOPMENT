@@ -1,0 +1,25 @@
+h1 {
+    font-family: 'Libre Baskerville', serif;
+    text-transform: uppercase;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+img {
+    width: 100%;
+    border: 5px solid white;
+}
+
+div {
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 2%;
+    text-align: center;
+}
+
+p {
+    font-weight: bolder;
+}
