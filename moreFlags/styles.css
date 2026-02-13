@@ -1,0 +1,183 @@
+/* most flags assume a rectangular shape, so my first step is to define a class that will be used to instantiate all shapes, with rectangular dimensions.*/
+
+html{
+    background-color: antiquewhite;
+}
+
+.flags {
+    height: 300px;
+    width: 300px;
+    /*default color that can be overwritten*/
+    background-color: black;
+    position: relative;
+}
+
+.cicularCentre{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    position: relative;
+    top: 75px;
+    left: 75px;
+    /*default color that can be overwritten*/
+    background-color: black;
+}
+
+
+/*another general classes for shapes that are halfed horizontally and have a different color for each half*/
+
+.horizontalHalf{
+    height: 150px;
+    width: 300px;
+}
+
+/*this is also redundant
+
+/* do for a class for shapes that are divided in three horizontal*/
+
+.verticalHalf{
+    width: 100px;
+    height: 300px;
+    position: absolute;
+}
+/* this is redundant*/
+
+.HorizontalHalf{
+    width: 300px;
+    height: 100px;
+    position: absolute;
+}
+/* Another class for shapes cut in three vertically why don't you set relative on the flag*/
+
+
+.verticalQouter{
+    width: 300px;
+    height: 100px;
+    position: relative;
+}
+
+
+/* done with the general classes */
+
+#japanFlag{
+     background-color: white;
+}
+
+#japanCentre{
+    background-color: red;
+}
+
+#palauFlag{
+    background-color: lightblue;
+}
+
+#palauCentre{
+    background-color: yellow;
+}
+
+#bangladeshFlag{
+    background-color: green;
+}
+
+#bangladeshCentre{
+    background-color: red;
+}
+
+#ukraineFirstHalf{
+    background-color: blue;
+}
+
+#ukraineSecondHalf{
+    background-color: yellow;
+}
+
+#polandFirstHalf{
+    background-color: white;
+}
+
+#polandSecondHalf{
+    background-color: red;
+}
+
+#monacoFirstHalf{
+    background-color: red;
+}
+
+#monacoSecondHalf{
+    background-color: white;
+}
+
+/*you open the site for exact color codes*/
+
+#indonesiaFirstHalf{
+    background-color: red;
+}
+
+#indonesiaSecondHalf{
+    background-color: white;
+}
+
+#belgiumFirstHalf{
+    background-color: black;
+}
+
+#belgiumSecondHalf{
+    background-color: yellow;
+    left: 100px;
+}
+
+#belgiumThirdHalf{
+    background-color: red;
+    left: 200px;
+}
+
+#nigeriaFirstHalf{
+    background-color: green;
+}
+
+#nigeriaSecondHalf{
+    background-color: white;
+    left: 100px;
+}
+
+#nigeriaThirdHalf{
+    background-color: green;
+    left: 200px;
+}
+
+
+#yemenFirstHalf{
+    background-color: red;
+}
+
+#yemenSecondHalf{
+    background-color: white;
+}
+
+#yemenThirdHalf{
+    background-color: black;
+}
+
+
+
+#egyptFirstHalf{
+    background-color: red;
+}
+
+#egyptSecondHalf{
+    background-color: white;
+    left: 100px;
+}
+
+#egyptThirdHalf{
+    background-color: black;
+    left: 200px;
+}
+
+#austriaFirstHalf, #austriaThirdHalf{
+    background-color: red;
+}
+
+#austriaSecondHalf{
+    background-color: white;
+}
