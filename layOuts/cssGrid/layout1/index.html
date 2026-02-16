@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Layout</title>
+    <style>
+        #block-one{
+            background-color: rgb(216, 87, 87); 
+        }
+
+        #block-two{
+            background-color: rgb(128, 180, 148);
+        }
+
+        #block-three{
+            background-color: rgb(130, 122, 122); 
+        }
+
+        .container{
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: 2fr 1fr;
+            width: 800px;
+            height: 800px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="block-one"></div>
+        <div id="block-two"></div>
+        <div id="block-three"></div>
+    </div>
+</body>
+</html>
+
+
