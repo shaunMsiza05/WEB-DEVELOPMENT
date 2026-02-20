@@ -4,46 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        .container{
-            display: grid;
-            width: 100vw;
-            height: 100vh;
-            grid-template-columns: 1fr 1fr;
-            grid-template-rows: 0.3fr 1fr 1fr;
-            grid-template-areas: 
-            "navbar navbar"
-            "content-left content-right"
-            "footer-left footer-right";
-            gap: 10px;
-        }
-
-        #item1{
-            background-color: gray;
-            grid-area: navbar;
-
-        }
-
-        #item2{
-            background-color: rgb(158, 58, 58);
-            grid-area: content-left;
-        }
-
-        #item3{
-            background-color: rgb(53, 171, 121);
-            grid-area: content-right;
-        }
-
-        #item4{
-            background-color: rgb(53, 171, 121);
-            grid-area: footer-left;
-        }
-
-        #item5{
-            background-color: rgb(158, 58, 58);
-            grid-area: footer-right;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+
+    .main-container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .grid-container{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1fr;
+      width: 748px;
+      height: 748px;
+      background-color: #F0F1EC;
+    }
+
+    .container div{
+      width: 100px;
+      height: 100px;
+    
+    }
+
+    #block-one {
+      width: 320px;
+      height: 414px;
+      background-color: #E72F24;
+      border-right: 9px solid #232629;
+    }
+    
+    #block-five{
+      width: 351px;
+      height: 285px;
+      border-top: 9px solid #232629;
+     border-bottom: 9px solid #232629;
+     border-right:  9px solid #232629;
+    }
+
+    #block-four{
+      width: 320px;
+      height: 285px;
+      border-top: 9px solid #232629;
+     border-bottom: 9px solid #232629;
+     border-right: 9px solid #232629;
+    }
+
+     #block-six{
+      width: 50px;
+      height: 130px;
+      border-bottom: 10px solid #232629;
+      background-color: #004592;
+      border-top: 9px solid #232629;
+    }
+
+    #block-eight{
+      display: flex;
+      width: 351px;
+    border-right: 9px solid #232629;
+    height: 20px;
+    }
+
+    #block-seven{
+      width: 320px;
+      height: 20px;
+      border-right: 9px solid #232629;
+      
+    }
+
+    #block-eight-1{
+      width: 198px;
+      height: 20px;
+      background-color: #F9D01E;
+    }
+
+    #block-eight-2{
+      width: 153px;
+      height: 20px;
+      background-color: #232629;
+    }
+
+  </style>
+</head>
+
+<body>
+  <!-- Write your HTML here -->
+   <div class="main-container">
+    <div class="grid-container">
+    <div id="block-one"></div>
+    <div id="block-two"></div>
+    <div id="block-three"></div>
+    <div id="block-four"></div>
+    <div id="block-five"></div>
+    <div id="block-six"></div>
+    <div id="block-seven"></div>
+    <div id="block-eight">
+      <div id="block-eight-1"></div>
+      <div id="block-eight-2"></div>
+    </div>
+    <div id="block-nine"></div>
+   </div>
+   </div>
+</body>
+
+</html>
